@@ -1,0 +1,6 @@
+filename,label,total_frames,valid_frames,missing_frames,valid_segments,longest_segment,shape,dtype
+Absent__session106__clip014.h5,Absent,166,52,114,1,52,"(166, 2, 21, 3)",float32
+Absent__session117__clip014.h5,Absent,150,41,109,1,41,"(150, 2, 21, 3)",float32
+Absent__session126__clip029.h5,Absent,150,40,110,2,27,"(150, 2, 21, 3)",float32
+Big__session117__clip010.h5,Big,166,49,117,3,38,"(166, 2, 21, 3)",float32
+Big__session126__clip005.h5,Big,148,41,107,3,38,"(148, 2, 21, 3)",float32
